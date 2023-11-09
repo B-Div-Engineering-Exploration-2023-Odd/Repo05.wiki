@@ -1,0 +1,2 @@
+## PROBLEM DEFINATION
+Design a electronic flower which has brightness controlling system and the petals as well as  leaves should be made up of 3d printer .it can have or cannot have decoration like pearls. The flower should be placed in plastic or wooden pot at bottom, and it must also have a bettery supported system with Iot connectivity.
