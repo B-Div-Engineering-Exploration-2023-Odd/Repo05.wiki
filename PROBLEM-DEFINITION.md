@@ -1,6 +1,6 @@
 ## PROBLEM DEFINATION
-    Design an electronic flower which has brightness controlling system and the petals as well as leaves should be made up of 3d printer. It can have or cannot have decoration like pearls. The flower should be placed in plastic or wooden pot at bottom, and it must also have a battery supported system with Iot connectivity.
-    Creating an interactive electronic flower sculpture that uses light and sensors to respond to its surroundings. The flower should be aesthetically pleasing and evoke a sense of wonder and curiosity. It should also be educational, teaching viewers about the principles of electricity and electronics.
+    Design an electronic flower which has brightness controlling system and the petals as well as leaves should be made up of 3d printer. It can have or cannot have decoration like pearls. The flower should be placed in plastic or wooden pot at bottom, and it must also have a battery supported system with Iot connectivity.          
+    Creating an interactive electronic flower sculpture that uses light and sensors to respond to its surroundings. The flower should be aesthetically pleasing and evoke a sense of wonder and curiosity. It should also be educational, teaching viewers about the principles of electricity and electronics.            
 
 Specific Challenges:
 
