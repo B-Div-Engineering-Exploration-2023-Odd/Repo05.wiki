@@ -15,4 +15,4 @@ SLNO | NAME OF THE COMPONENTS | SPECIFICATIONS | QUANTITY | COST
 12|HC - 05 Bluetooth Serial Module|conetivity area 50-100m|1|400-500
 13|USB Cable A to B|--|1|50-100
 14|Thin Speaker|--|1|20-30
-15|LED - RGB Addressable,PTH|5mm Diffused (5 Pack)|20-25
+15|LED - RGB Addressable,PTH|5mm Diffused (5 Pack)|10-15|20-25
