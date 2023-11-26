@@ -1,13 +1,8 @@
-
-S.No. | Student Name | Student Roll No. | Student SRN | E-mail Id | Branch
--- | -- | -- | -- | -- | --
-1. | Darshan Garagatti | 718 | 01fe21bcs023 | 01fe21bcs023@kletech.ac.in | Computer Science
-2. | Shreya Illur | 765 | 01fe21bec030 | 01fe21bec030@kletech.ac.in | Electronics & Communication
-3. | Saisamarth Udikeri | 702 | 01fe21bcs003 | 01fe21bcs003@kletech.ac.in | Computer science
-4. | Namrata Kanamadi | 712 | 01fe21bcs013 | 01fe21bcs013@kletech.ac.in | Computer Science
-
-	Student Name	Student Roll No.	Student SRN	E-mail Id	Branch
-1.	Darshan Garagatti	718	01fe21bcs023	[01fe21bcs023@kletech.ac.in](mailto:01fe21bcs023@kletech.ac.in)	Computer Science
-2.	Shreya Illur	765	01fe21bec030	[01fe21bec030@kletech.ac.in](mailto:01fe21bec030@kletech.ac.in)	Electronics & Communication
-3.	Saisamarth Udikeri	702	01fe21bcs003	[01fe21bcs003@kletech.ac.in](mailto:01fe21bcs003@kletech.ac.in)	Computer science
-4.	Namrata Kanamadi	712	01fe21bcs013	[01fe21bcs013@kletech.ac.in](mailto:01fe21bcs013@kletech.ac.in)	Computer Science
+|        Serial no         |        Subfunctions        |        Mean 1        |        Mean 2        |        Mean 3        |        Mean 4        |
+|--------------------------|----------------------------|----------------------|----------------------|----------------------|----------------------|
+|1|Power sources|Solar panels|Rechargable battery|Electrical plug |Wireed charging|
+|2|Materials|Plastic|Metals|Fibre|Glass|
+|3| Illumination | RGB leds|Micro led|fibre optics|
+|4|Motors|Servo motors| DC motors |Stepper motors |BLDC motors|
+|5|Sensor|Photo sensors |Touch sensors |Humidity sensor | IR sensor |
+|6|BASE/CONTAINERS|decorative pot or vase |stand or pedestal |wall mount opt|magnetic base for versatile placement  |
