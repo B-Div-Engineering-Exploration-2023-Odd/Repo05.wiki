@@ -1,5 +1,27 @@
 #                                                               -:PROBLEM DEFINITION:-
 Designing an electronic flower which is semiautomatic, portable, and easy to carry. The colour of the flower should be white. The weight of the model should be around 500-800 grams. The budget is approximately around 2000 rupees. The warranty is for 1-2 years. The number of flowers needed is 1 consisting of 4 petals. The flower should be able to bloom and come back to its original position in 6-7 seconds. The duration for completing this project is 3 months. The size of the petals is 4-5 inches, the size and diameter is 6-8 inches. While the flower is blooming, it should display a light.
+ 
+
+ELECTONIC FLOWER |   |   |   |  
+-- | -- | -- | -- | --
+  | PROBLEM DEFINITION: |   |   |  
+Question | Answers | Objective | Function | Constraint
+is model simple or complex? | simple | ✓ |   |  
+what is the weight of the model? | 500-800 gram |   |   | ✓
+what is the budget for this project? | 2000 |   |   | ✓
+what is the warranty of model | 3 years |   |   | ✓
+how many flowers are needed ? | 1 |   |   | ✓
+what is the colour of the flowers? | white | ✓ |   |  
+how many petals does flower consist of? | 4 petals |   |   | ✓
+do you need led lights to display? | yes |   | ✓ |  
+what is the size of the petals? | 4-5 inches |   |   | ✓
+what is the duration to complete this model? | 3 months |   |   | ✓
+is the flower blooming ? | yes |   | ✓ |  
+what is the size of the stem? | 6-8 inches |   |   | ✓
+Should it be portable or fixed? | portable | ✓ |   |  
+The size and diameter is | 6-8 inches |   |   | ✓
+The model should be automatic or manual? | semiautomatic | ✓ |   |  
+
 
 
 ## OBJECTIVE-1:
