@@ -25,10 +25,14 @@ The model should be automatic or manual? | semiautomatic | ✓ |   |  
 
 
 ## OBJECTIVE-1:
-1. The flower model should be simple
-1. It should be semiautomatic 
-1. It should be portable and easy to carry  
-1. The colour of flower should be white 
+
+Sl.no | OBJECTIVES
+-- | --
+1 | The flower model should be simple
+2 | It should be semiautomatic
+3 | it should be portable and easy to carry.
+4 | the colour of flower should be white
+
 
 
 
@@ -37,18 +41,27 @@ The model should be automatic or manual? | semiautomatic | ✓ |   |  
 Designing an electronic flower which is semiautomatic ,portable and easy to carry .The colour of the flower should be white.  
 
 ### CONSTRAINTS:
-1. The weight of the model is 500-800 grams 
-1. The budget for this project is rs 2000  
-1. The duration to complete this model is 3 months  
-1. The size of petals is 4-5 inches  
+
+Sl.no | CONSTRAINTS
+-- | --
+1 | The weight of the model is 500-800 grams
+2 | The budget for this project is rs 2000
+3 | The duration to complete this model is 3 months
+4 | The size of petals is 4-5 inches
+
 
 ## PROBLEM DEFINITION VERSION-1.2: 
   
 Designing an electronic flower which is semiautomatic, portable and easy to carry .The color of the flower should be white.The weight of the model is around 500-800 grams. budget for this project is Rs 2000.The warranty is of 1-2 years. The flower needed is 1 consist of 4 petals.The duration to complete this project is 3 months. The size of petals is 4-5 inches ,size and diameter of stem is 6-8 inches.   
 
 ### FUNCTIONS: 
-1. The blooming of the flower 
-1. It should display led light while blooming  
+
+Sl.no | FUNCTIONS
+-- | --
+1 | The blooming of the flower
+2 | It should display led light while blooming
+3 | The flower should bloom and come back to normal in 6-7 seconds.
+
 
 ## PROBLEM DEFINITION VERSION-1.3:  
 
