@@ -1,6 +1,6 @@
-|        Serial no         |        Subfunctions        |        Mean 1        |        Mean 2        |        Mean 3        |        Mean 4        |
+|       SERIAL NO      |       STUDENTS NAME      |       USN NO        |      ROLL NO       |        EMAIL ID     |       BRANCH NAME     |
 |--------------------------|----------------------------|----------------------|----------------------|----------------------|----------------------|
-|1|Power sources|Solar panels|Rechargable battery|Electrical plug |Wireed charging|
+|1|Anjali purohit|Solar panels|Rechargable battery|Electrical plug |Wireed charging|
 |2|Materials|Plastic|Metals|Fibre|Glass|
 |3| Illumination | RGB leds|Micro led|fibre optics|
 |4|Motors|Servo motors| DC motors |Stepper motors |BLDC motors|
