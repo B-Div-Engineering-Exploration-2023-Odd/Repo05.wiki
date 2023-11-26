@@ -28,5 +28,7 @@ Designing an electronic flower which is semiautomatic, portable and easy to carr
 1. The blooming of the flower 
 1. It should display led light while blooming  
 
-## PROBLEM DEFINITION VERSION-1.3:  
+## PROBLEM DEFINITION VERSION-1.3:  
+
+Designing an electronic flower which is semiautomatic, portable and easy to carry. The color of the flower should be white.The weight of model should be around 500-800 grams.The budget is approximately around rs 2000.The warranty is for 1-2 years.The flower needed is 1 consisting of 6 petals. the flower should be able to bloom and come back to its original position in 6-7 seconds.The duration to complete this project is 3 months.The size of petals is 4-5 inches,size and diameter is of 6-8 inches ,8mm and size of leaf is 2-3 inches. While the flower is blooming it should display light. 
 
