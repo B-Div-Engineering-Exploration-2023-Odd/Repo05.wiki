@@ -11,4 +11,4 @@ SLNO | NAME OF THE COMPONENTS | SPECIFICATIONS | QUANTITY | COST
 08|Arduino | mega 2560 | 1 | 2000
 09 | relay module | 5v | 1 | 100-400
 10 | breadboard | 400 points | 1 | 80
-
+11|HC - 05 Bluetooth Serial Module|conetivity area 50-100m|1|400-500
