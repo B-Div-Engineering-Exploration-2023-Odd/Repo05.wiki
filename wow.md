@@ -1,8 +1,7 @@
 |       SERIAL NO      |       STUDENTS NAME      |       USN NO        |      ROLL NO       |        EMAIL ID     |       BRANCH NAME     |
 |--------------------------|----------------------------|----------------------|----------------------|----------------------|----------------------|
-|1|Anjali purohit|Solar panels|Rechargable battery|Electrical plug |Wireed charging|
-|2|Materials|Plastic|Metals|Fibre|Glass|
-|3| Illumination | RGB leds|Micro led|fibre optics|
-|4|Motors|Servo motors| DC motors |Stepper motors |BLDC motors|
-|5|Sensor|Photo sensors |Touch sensors |Humidity sensor | IR sensor |
-|6|BASE/CONTAINERS|decorative pot or vase |stand or pedestal |wall mount opt|magnetic base for versatile placement  |
+|1|Anjali Purohit|01FE23BME000|233|01fe23bme000@gmal.com |Mechanical|
+|2|Soumya |01FE23BBT000|204|C|Biotechnology|
+|3| Ashfeen Kazi |01FE23BBT000 |262|01fe23bbt000@gmal.com|Biotechnology|
+|4|Abhay|01FE23BME000|232 |01fe23bbt000@gmal.com|Mechanical|
+|5|Ishwar Sarawad|01FE23BAR045 |273 |01fe23bme000@gmal.com| Automation and Robotics |
