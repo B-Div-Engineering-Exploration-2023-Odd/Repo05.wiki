@@ -31,14 +31,14 @@ Sl.no | OBJECTIVES
 1 | The flower model should be simple
 2 | It should be semiautomatic
 3 | it should be portable and easy to carry.
-4 | the colour of flower should be white
+4 | the colour of flower should be blue
 
 
 
 
 ## PROBLEM DEFINITION VERSION-1.1:  
 
-Designing an electronic flower which is semiautomatic ,portable and easy to carry .The colour of the flower should be white.  
+Designing an electronic flower which is semiautomatic ,portable and easy to carry .The colour of the flower should be blue.  
 
 ### CONSTRAINTS:
 
@@ -52,7 +52,7 @@ Sl.no | CONSTRAINTS
 
 ## PROBLEM DEFINITION VERSION-1.2: 
   
-Designing an electronic flower which is semiautomatic, portable and easy to carry .The color of the flower should be white.The weight of the model is around 500-800 grams. budget for this project is Rs 2000.The warranty is of 1-2 years. The flower needed is 1 consist of 4 petals.The duration to complete this project is 3 months. The size of petals is 4-5 inches ,size and diameter of stem is 6-8 inches.   
+Designing an electronic flower which is semiautomatic, portable and easy to carry .The color of the flower should be blue.The weight of the model is around 500-800 grams. budget for this project is Rs 4500.The warranty is of 1-2 years. The flower needed is 1 consist of 4 petals.The duration to complete this project is 3 months. The size of petals is 4-5 inches ,size and diameter of stem is 6-8 inches.   
 
 ### FUNCTIONS: 
 
@@ -65,9 +65,9 @@ Sl.no | FUNCTIONS
 
 ## PROBLEM DEFINITION VERSION-1.3:  
 
-Designing an electronic flower which is semiautomatic, portable and easy to carry. The color of the flower should be white.The weight of model should be around 500-800 grams.The budget is approximately around rs 2000.The warranty is for 1-2 years.The flower needed is 1 consisting of 6 petals. the flower should be able to bloom and come back to its original position in 6-7 seconds.The duration to complete this project is 3 months.The size of petals is 4-5 inches,size and diameter is of 6-8 inches ,8mm and size of leaf is 2-3 inches. While the flower is blooming it should display light.   
+Designing an electronic flower which is semiautomatic, portable and easy to carry. The color of the flower should be blue .The weight of model should be around 500-800 grams.The budget is approximately around rs 4500.The warranty is for 1-2 years.The flower needed is 1 consisting of 6 petals. the flower should be able to bloom and come back to its original position in 6-7 seconds.The duration to complete this project is 3 months.The size of petals is 4-5 inches,size and diameter is of 6-8 inches ,8mm and size of leaf is 2-3 inches. While the flower is blooming it should display light.   
 
 ## Final Problem Definition:  
 
-Designing an electronic flower which is semiautomatic, portable and easy to carry. The weight of model should be around 500-800 grams. The budget is approximately around 2000 rupees. The number of flowers needed is 1 consisting of 3/5 petals. The number of flowers needed is 1 consisting of 5 petals. The flower should be able to bloom and come back to its original position. The size of petals is 3 inches,size and diameter is of 6 inches . While the flower is blooming it should display light.
+Designing an electronic flower which is semiautomatic, portable and easy to carry. The weight of model should be around 500-800 grams. The budget is approximately around 4500 rupees. The number of flowers needed is 1 consisting of 3/5 petals. The number of flowers needed is 1 consisting of 5 petals. The flower should be able to bloom and come back to its original position. The size of petals is 3 inches,size and diameter is of 6 inches . While the flower is blooming it should display light.
 
