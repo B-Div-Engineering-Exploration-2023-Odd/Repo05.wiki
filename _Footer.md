@@ -1,3 +1,5 @@
+
+***
                                     SUSTAINABILITY IN ENGINEERING 
 1. calculate the reduction in co2 emission by replacing a 250-w incandescent lamp by a 40w LED lamp which gives the same illumination, if the lamp which gives the same illumination, if the lamp is used for 4hours in a day and 360
 days in a year. Also calculate. 
@@ -21,7 +23,7 @@ ANSWER:
                             =100Liters
                MONEY SAVED=100*102
                           =10200 Rs.
-3.A family 
+
    
               
 
