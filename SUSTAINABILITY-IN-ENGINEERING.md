@@ -34,22 +34,22 @@ ANSWER:
 ANSWER:    
 i> CO2 EMISSION PER HOUR WITH OPEN VESSEL COOLING =180gm/hr.  
                                                   =0.018kg/hr.  
-ii> CO2 EMISSION PER HOUR WITH PRESSURE COOKER COOLING =180*25   
+ii> CO2 EMISSION PER HOUR WITH PRESSURE COOKER COOLING =180 * 25   
                                                       =69.265gm/hr.   
                                                        =0.06926kg/hr.    
-iii> CO2 REDUCTION PER YEAR = (180-69.26) *24   
+iii> CO2 REDUCTION PER YEAR = (180-69.26) * 24   
                          =285.76gm/day  
                          =0.28576kg/hr.   
-iv> CO2 REDUCTION PER YEAR=285.76*365   
+iv> CO2 REDUCTION PER YEAR=285.76 * 365   
                         =104256.4gm/year   
                         =104.2564kg/hr.    
-* Saving in LPG per day= (180-69.26) *25   
+* Saving in LPG per day= (180-69.26) * 25   
                        =777.35gm/day    
                         =0.77735kg/day   
-*Saving in LPG per year=777.35*365    
+*Saving in LPG per year=777.35 * 365    
                          =283605.75gm/year   
                          =283.605kg/year   
-* Savings in LPG cylinder per year=283605.75/14.2*1000   
+* Savings in LPG cylinder per year=283605.75/14.2 * 1000   
                                    =19.9723592   
 
 
