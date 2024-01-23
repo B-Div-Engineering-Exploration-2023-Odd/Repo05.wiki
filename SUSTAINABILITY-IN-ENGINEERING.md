@@ -15,10 +15,10 @@ ANSWER:
 
 
 
- 02.How much amount of co2 and money can be saved if bike cooling is done? assume bike gives a mileage of 60km/L 
- you travel approximately 20kms every day for 300 days in a year. Assume price of petrol as Rs102 and 2.296kg of  
- co2 is produced per liters of petrol.   
- ANSWER:  
+  02.How much amount of co2 and money can be saved if bike cooling is done? assume bike gives a mileage of 60km/L 
+  you travel approximately 20kms every day for 300 days in a year. Assume price of petrol as Rs102 and 2.296kg of  
+  co2 is produced per liters of petrol.   
+  ANSWER:  
    THE AMOUNT OF Co2 SAVED=2.296*20*300/60   
                            =229.6Kg  
                      PETROL=20*300/60  
