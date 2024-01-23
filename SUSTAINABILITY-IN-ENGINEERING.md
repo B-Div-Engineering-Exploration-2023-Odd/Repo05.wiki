@@ -43,13 +43,13 @@ iii> CO2 REDUCTION PER YEAR = (180-69.26) * 24
 iv> CO2 REDUCTION PER YEAR=285.76 * 365   
                         =104256.4gm/year   
                         =104.2564kg/hr.    
-• Saving in LPG per day= (180-69.26) * 25   
+v> Saving in LPG per day= (180-69.26) * 25   
                        =777.35gm/day    
                         =0.77735kg/day   
-• Saving in LPG per year=777.35 * 365    
+vi>  Saving in LPG per year=777.35 * 365    
                          =283605.75gm/year   
                          =283.605kg/year   
-• Savings in LPG cylinder per year=283605.75/14.2 * 1000   
+vii>  Savings in LPG cylinder per year=283605.75/14.2 * 1000   
                                    =19.9723592   
 
 
