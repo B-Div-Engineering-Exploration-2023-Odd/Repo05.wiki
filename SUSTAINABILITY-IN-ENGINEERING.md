@@ -3,7 +3,7 @@
                                     SUSTAINABILITY IN ENGINEERING 
 1. calculate the reduction in co2 emission by replacing a 250-w incandescent lamp by a 40w LED lamp which gives the same illumination, if the lamp which gives the same illumination, if the lamp is used for 4hours in a day and 360
 days in a year. Also calculate. 
-The savings if the unit of electricity is.RS 6.5 assume. the emission factor as 0.85 kg co2/kwh 
+The savings if the unit of electricity is.RS 6.5 assume. the emission factor as 0.85 kg co2/kwh  
 ANSWER:
   1. POWER SAVED=250-W - 40-W=210-W
   2. ENERGY SAVED PER YEAR=0.21KW
