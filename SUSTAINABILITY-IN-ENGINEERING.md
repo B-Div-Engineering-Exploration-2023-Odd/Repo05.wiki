@@ -7,8 +7,8 @@ ANSWER:
   i> POWER SAVED=250-W - 40-W=210-W  
   ii> ENERGY SAVED PER YEAR=0.21KW  
   iii> REDUCTION IN CO2 EMISSION=ENERGY SAVED PER YEAR * EMISSION FACTOR    
-                                 =0.21 * 0.85  
-                                 =0.1785Kg  
+                                       =0.21 * 0.85  
+                                       =0.1785Kg  
   iv> SAVINGS=ENERGY SAVED PER YEAR * UNIT OF COST OF ELECTRICITY   
              =0.21 * 0.5  
              =1.365KWH  
