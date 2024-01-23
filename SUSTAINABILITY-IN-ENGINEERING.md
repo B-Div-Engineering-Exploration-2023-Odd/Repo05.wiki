@@ -55,7 +55,7 @@ iv> CO2 REDUCTION PER YEAR=285.76 * 365
 
 
 
-04. • A family of8 members who take bath daily. During summer the entire family takes cold water bat for 60 days. Each person consumes 25 liters of hot water on an average per day.
+04.• A family of8 members who take bath daily. During summer the entire family takes cold water bat for 60 days. Each person consumes 25 liters of hot water on an average per day.
 
 • If the water electric geyser consumes 1.2kwh energy to heat 25 liters of the water to the required temperature, how much energy is consumed in a year for heating the water?
 
