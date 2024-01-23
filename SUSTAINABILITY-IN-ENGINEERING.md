@@ -11,7 +11,7 @@ ANSWER:
                                        =0.1785Kg  
   iv> SAVINGS=ENERGY SAVED PER YEAR * UNIT OF COST OF ELECTRICITY   
              =0.21 * 0.5  
-             =1.365KWH  
+             =1.365KWH    
 
 
 
