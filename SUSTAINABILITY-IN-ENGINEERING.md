@@ -63,17 +63,17 @@ iv> CO2 REDUCTION PER YEAR=285.76 * 365
    the same temperature as that supplied by electric geyser, calculate the net reduction in co2 emission.  
   • Also calculate the saving in electricity bill, if the cost of energy is Rs 7/kwh.  
  ANSWER:  
-  1.Hot water consumption per person only =25 liters     
-  2.Total hot water consumption per day for the family=200*365     
+  i> Hot water consumption per person only =25 liters     
+  ii> Total hot water consumption per day for the family=200 * 365     
                                                      =73000 liters    
-3.Energy consumption per 25 liters of water=1.2kwh     
-4.Energy consumption per liter =12*25     
+iii> Energy consumption per 25 liters of water=1.2kwh     
+iv> Energy consumption per liter =12 * 25     
                                =0.048kwh     
-5.Total energy consumption in a year for heating water using the electricity geyser =0.048*73000    
+v> Total energy consumption in a year for heating water using the electricity geyser =0.048 * 73000    
                                                                                     =3504kwh                              
-co2 emission from using the electric geyser=3504kwh*0.85     
+vi> CO2 emission from using the electric geyser=3504kwh * 0.85     
                                             =2978.4kg              
-The GST of energy=3504*7               
+vii> The GST of energy=3504 * 7               
                   =24528 Rs          
  
 
