@@ -28,10 +28,10 @@ ANSWER:
 
 
 
-03.* A family uses cooking pans and pots with lids for cooking and never practiced cooking dal with rice in one gas (as it is not possible in open vessel cooking). After educating the family about sustainable technologies and practices, the family started using pressure cookers for all its cooking needs. 
-*The family cooks 28 cups of rice and 14 cups of dal per week. The LPG burner consumes 180 gm/hr. to cook every 2 cups of rice and 1 cup of dal, the LPG burning duration is 25 mins and 40 minutes on open vessel respectively and only 25 minutes when pressure cooker is used (as rice and dal are cooked in one go). 
-* What is the reduction in co2 emission which can be achieved in a year (365 days) by using new cooking practices. Also calculate. the savings in LPG and money if the cost of each cylinder is Rs 1122. Each cylinder contains 14.2 kg of LPG. 
-ANSWER: 
+03. A family uses cooking pans and pots with lids for cooking and never practiced cooking dal with rice in one gas (as it is not possible in open vessel cooking). After educating the family about sustainable technologies and practices, the family started using pressure cookers for all its cooking needs.   
+The family cooks 28 cups of rice and 14 cups of dal per week. The LPG burner consumes 180 gm/hr. to cook every 2 cups of rice and 1 cup of dal, the LPG burning duration is 25 mins and 40 minutes on open vessel respectively and only 25 minutes when pressure cooker is used (as rice and dal are cooked in one go).    
+What is the reduction in co2 emission which can be achieved in a year (365 days) by using new cooking practices. Also calculate. the savings in LPG and money if the cost of each cylinder is Rs 1122. Each cylinder contains 14.2 kg of LPG.    
+ANSWER:    
 i> CO2 EMISSION PER HOUR WITH OPEN VESSEL COOLING =180gm/hr.
                                                   =0.018kg/hr.
 ii> CO2 EMISSION PER HOUR WITH PRESSURE COOKER COOLING =180*25
