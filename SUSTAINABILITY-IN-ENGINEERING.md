@@ -1,7 +1,7 @@
 
 ***
                                     SUSTAINABILITY IN ENGINEERING 
-01.calculate the reduction in co2 emission by replacing a 250-w incandescent lamp by a 40w LED lamp which gives the same illumination, if the lamp which gives the same illumination, if the lamp is used for 4hours in a day and 360days in a year.  
+01. calculate the reduction in co2 emission by replacing a 250-w incandescent lamp by a 40w LED lamp which gives the same illumination, if the lamp which gives the same illumination, if the lamp is used for 4hours in a day and 360days in a year.  
 Also calculate the savings if the unit of electricity is.RS 6.5 assume. the emission factor as 0.85 kg co2/kwh  
 ANSWER:  
   i> POWER SAVED=250-W - 40-W=210-W  
@@ -15,7 +15,7 @@ ANSWER:
 
 
 
-  02.How much amount of co2 and money can be saved if bike cooling is done? assume bike gives a mileage of 60km/L 
+  02. How much amount of co2 and money can be saved if bike cooling is done? assume bike gives a mileage of 60km/L 
   you travel approximately 20kms every day for 300 days in a year. Assume price of petrol as Rs102 and 2.296kg of  
   co2 is produced per liters of petrol.   
   ANSWER:  
