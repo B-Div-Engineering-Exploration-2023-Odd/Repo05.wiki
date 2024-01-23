@@ -55,14 +55,16 @@ iv> CO2 REDUCTION PER YEAR=285.76 * 365
 
 
 
-04. • A family of8 members who take bath daily. During summer the entire family takes cold water bat for 60 days. Each person consumes 25 liters of hot water on an average per day.  
+04. • A family of8 members who take bath daily. During summer the entire family takes cold water bat for 60 days. Each person consumes 25 liters of hot 
+  water on an average per day.  
 
- • If the water electric geyser consumes 1.2kwh energy to heat 25 liters of the water to the required temperature, how much energy is consumed in a year for heating the water? 
+  • If the water electric geyser consumes 1.2kwh energy to heat 25 liters of the water to the required temperature, how much energy is consumed in a year 
+    for heating the water? 
 
- • If a solar water heater of 200 liters hot water for 300 days in a year (60 days are excluded in a rainy season) to 
-the same temperature as that supplied by electric geyser, calculate the net reduction in co2 emission.  
+  • If a solar water heater of 200 liters hot water for 300 days in a year (60 days are excluded in a rainy season) to 
+   the same temperature as that supplied by electric geyser, calculate the net reduction in co2 emission.  
 
- • Also calculate the saving in electricity bill, if the cost of energy is Rs 7/kwh.  
+  • Also calculate the saving in electricity bill, if the cost of energy is Rs 7/kwh.  
  ANSWER:
 1.Hot water consumption per person only =25 liters   
 2.Total hot water consumption per day for the family=200*365   
