@@ -1,10 +1,1 @@
-
-
-
-
-
-![WhatsApp Image 2023-11-27 at 00 33 08_909c79ec](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo05/assets/147394771/6e2fb4f5-b001-4f6a-a495-82f479211599)
-
-
-
-
+![Screenshot 2024-02-13 103658](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo05/assets/147394771/f28349e1-d9c5-478d-b7ae-a631e1a2b11b)
