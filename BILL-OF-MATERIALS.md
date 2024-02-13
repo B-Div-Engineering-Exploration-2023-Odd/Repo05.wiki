@@ -15,3 +15,5 @@ SLNO | NAME OF THE COMPONENTS | SPECIFICATIONS | QUANTITY | COST
 12 | IR sensor | sensing range is 2cm | 1 | 100
 13|USB Cable A to B|--|1|50-100
 14|LED - RGB Addressable,PTH|5mm Diffused (5 Pack)|10-15|20-25
+
+### Total cost is around 4500Rs
