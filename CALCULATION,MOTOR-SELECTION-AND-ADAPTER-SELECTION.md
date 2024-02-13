@@ -38,6 +38,7 @@ Total mass = mass1+mass2+mass3+mass4 Total mass = 1.059 kg
 
 Force=m*g Force=8.37606 N
 
-torque=8.376*0.15 torque=1.2564 N-m
+torque=8.376
 
-torque * saftey factor 1.2564*1.5 1.8846 n-m
+torque * saftey factor = 8.376.564*1.5= 12.564Nm
+therefore the dc motor is have 30rpm
