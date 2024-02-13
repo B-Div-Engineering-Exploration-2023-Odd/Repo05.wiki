@@ -40,5 +40,8 @@ Force=m*g Force=8.37606 N
 
 torque=8.376
 
-torque * saftey factor = 8.376.564*1.5= 12.564Nm
-therefore the dc motor is have 30rpm
+torque * saftey factor = 8.376.564*1.5= 12.564Nm  
+approximate torque is 13 Nm.
+
+
+we using DC geared motor specification-side shaft therefore we need to use a dc motor is have a 30rpm motor.
