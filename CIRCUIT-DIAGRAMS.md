@@ -1,1 +1,6 @@
 ![Screenshot 2024-02-13 103658](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo05/assets/147394771/39a5a44b-a2d6-438d-843a-641879341a53)
+![Screenshot 2024-02-13 102918](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo05/assets/147394771/99288575-976a-49d6-853c-968a847c92a0)
+![Screenshot 2024-02-13 102744](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo05/assets/147394771/dcdf44bd-c8c5-46ab-b8a8-57267b2b8d41)
+![Screenshot 2024-02-13 102553](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo05/assets/147394771/c5914830-b5b2-4abc-b4d4-bc059abac4a5)
+![Screenshot 2024-02-13 102500](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo05/assets/147394771/578ebe46-8333-4f15-89c9-92a0ef6e0bc2)
+![Screenshot 2024-02-13 102303](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo05/assets/147394771/26e1c89f-a9d1-423e-b457-699011085e4a)
