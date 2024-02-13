@@ -2,7 +2,7 @@
 |---------|----------|--------------------|---------|-----------|-----------------------|---------------------|
 |Petals|Acrylic sheet|4mm|4|0.040|117|18.7|
 |Base|Foam board|8mm|5|0.014|85|5.95|
-|Petals|3d print|-|4|0.040|175|28|
+|Petal to holder connector|3d print|-|4|0.040|175|28|
 |Petal holder|3d print|-|1|0.025|175|4.375|
 |Stem|Nylon rod|160mm|1|0.02|175|3.5|4.743|
 |Gear holder rod|Nylon rod|200mm|1|0.025|175|4.375|
