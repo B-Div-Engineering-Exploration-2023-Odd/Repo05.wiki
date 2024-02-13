@@ -7,11 +7,11 @@ ELECTONIC FLOWER |   |   |   |  
   | PROBLEM DEFINITION: |   |   |  
 Question | Answers | Objective | Function | Constraint
 is model simple or complex? | simple | ✓ |   |  
-what is the weight of the model? | 500-800 gram |   |   | ✓
+what is the weight of the model? | 850-1050 gram |   |   | ✓
 what is the budget for this project? | 2000 |   |   | ✓
 what is the warranty of model | 3 years |   |   | ✓
 how many flowers are needed ? | 1 |   |   | ✓
-what is the colour of the flowers? | white | ✓ |   |  
+what is the colour of the flowers? | white and blue | ✓ |   |  
 how many petals does flower consist of? | 4 petals |   |   | ✓
 do you need led lights to display? | yes |   | ✓ |  
 what is the size of the petals? | 4-5 inches |   |   | ✓
